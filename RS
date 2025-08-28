@@ -1,0 +1,7 @@
+echo "# R.Surya" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/suryaprakashsuryaprakash73379-gif/R.Surya.git
+git push -u origin main
